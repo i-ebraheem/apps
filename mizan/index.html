@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-ar="ميزان | حسابات المزارعين في المخزن: فلوس وبرانيك من غير إنترنت" data-en="Mizan | Farmer accounts for produce warehouses, offline">ميزان | حسابات المزارعين في المخزن: فلوس وبرانيك من غير إنترنت</title>
+  <meta name="description" content="ميزان: برنامج حسابات المزارعين لمخزن الفاكهة. سجّل اليومية: توزيع البرانيك والتوريد والفارغ، والمرتجع والمستلزمات والدفعات. رصيد كل مزارع له ولا عليه، رصيد البرانيك، كشف حساب مطبوع، وقفلة الموسم. على جهاز ويندوز واحد ومن غير إنترنت. جرّبه ببلاش ١٤ يوم.">
+  <meta name="theme-color" content="#4a6a1e">
+  <link rel="icon" href="favicon.ico">
+  <meta property="og:title" content="ميزان، حسابات المزارعين في المخزن: فلوس وبرانيك من غير إنترنت">
+  <meta property="og:description" content="رصيد كل مزارع له ولا عليه، رصيد البرانيك، كشف حساب مطبوع، وقفلة الموسم. جرّبه ببلاش ١٤ يوم.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://apps.ebraheem.dev/mizan/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=20261213">
+  <style>
+    /* Mizan's own colour (olive green). Text contrast: white on --brand 6.2:1, --brand-strong on --brand-soft 7.5:1. */
+    body.mizan { --brand: #4a6a1e; --brand-strong: #38511a; --brand-soft: #e9efd9; --on-brand: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) body.mizan { --brand: #a8c97a; --brand-strong: #c8e0a4; --brand-soft: #26301a; --on-brand: #141d08; }
+    }
+    :root[data-theme="dark"] body.mizan { --brand: #a8c97a; --brand-strong: #c8e0a4; --brand-soft: #26301a; --on-brand: #141d08; }
+  </style>
+</head>
+<body class="mizan" data-page="mizan">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../">
+      <span class="logo-mark"><svg width="20" height="20"><use href="../assets/icons.svg#i-grid"/></svg></span>
+      <span><span lang="ar">برامج إبراهيم</span><span lang="en">Ebraheem Apps</span></span>
+    </a>
+    <nav class="nav" aria-label="sections">
+      <a href="#features"><span lang="ar">بيعمل إيه</span><span lang="en">What it does</span></a>
+      <a href="#plans"><span lang="ar">الاشتراك</span><span lang="en">Plans</span></a>
+      <a href="#faq"><span lang="ar">أسئلة</span><span lang="en">Questions</span></a>
+      <a href="#contact"><span lang="ar">كلّمنا</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" data-toggle-lang type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+      <button class="icon-btn" data-toggle-theme type="button" aria-label="theme"><svg width="18" height="18"><use href="../assets/icons.svg#i-moon"/></svg></button>
+      <a class="btn btn-primary btn-sm" href="#contact"><span lang="ar">جرّب ببلاش</span><span lang="en">Try it free</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <a class="crumb" href="../"><svg width="16" height="16"><use href="../assets/icons.svg#i-grid"/></svg><span lang="ar">كل البرامج</span><span lang="en">All apps</span></a>
+        <div><span class="eyebrow"><svg width="16" height="16"><use href="../assets/icons.svg#i-users"/></svg>
+          <span lang="ar">ميزان: حسابات المزارعين</span><span lang="en">Mizan: farmer accounts</span></span></div>
+        <h1>
+          <span lang="ar">ميزان، حساب كل مزارع في المخزن: <em>فلوسه وبرانيكه</em> يوم بيوم</span>
+          <span lang="en">Mizan keeps every farmer's account at your warehouse: <em>money and crates</em>, day by day</span>
+        </h1>
+        <p class="lead">
+          <span lang="ar">سجّل ورقة اليومية: توزيع البرانيك والتوريد والفارغ، والمرتجع والمستلزمات والدفعات. ميزان يحسب رصيد كل مزارع له ولا عليه، ورصيد البرانيك اللي معاه، ويطبعلك كشف حسابه. بيشتغل على ويندوز من غير إنترنت.</span>
+          <span lang="en">Type in the day's paper: crates handed out, deliveries and empty crates brought back, plus factory returns, supplies and payments. Mizan works out what each farmer is owed or owes, how many crates he still has, and prints his statement. Runs on Windows without the internet.</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact"><span lang="ar">جرّبه ببلاش ١٤ يوم</span><span lang="en">Try it free for 14 days</span></a>
+          <a class="btn btn-wa" href="#contact" data-wa data-src="hero" data-wa-ar="السلام عليكم، عايز أعرف أكتر عن برنامج ميزان لحسابات المزارعين." data-wa-en="Hello, I'd like to know more about Mizan, the farmer accounts app.">
+            <svg width="20" height="20"><use href="../assets/icons.svg#i-wa"/></svg><span lang="ar">كلّمنا واتساب</span><span lang="en">WhatsApp us</span></a>
+        </div>
+        <p class="fine"><span lang="ar">من غير ما تدفع حاجة في التجربة. بياناتك بتفضل على جهازك.</span><span lang="en">Nothing to pay during the trial. Your data stays on your computer.</span></p>
+      </div>
+
+      <!-- Drawn picture of the day page (made-up names and numbers) -->
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar"><i></i><i></i><i></i><span>اليومية</span></div>
+        <div class="mock-body">
+          <div class="mock-side">
+            <b>ميزان</b>
+            <a class="on">اليومية</a><a>الخصومات</a><a>المدفوعات</a><a>السجل</a>
+            <a>المزارعين</a><a>الأسعار</a><a>المواسم</a>
+            <b>البرنامج</b>
+            <a>الإعدادات</a><a>الترخيص</a>
+          </div>
+          <div class="mock-main">
+            <div class="mock-search"><svg width="16" height="16"><use href="../assets/icons.svg#i-users"/></svg> المزارع: اكتب جزءا من الاسم…</div>
+            <div class="mock-toast"><svg width="14" height="14"><use href="../assets/icons.svg#i-check"/></svg> تم الحفظ: فراولة، 12.75 للكيلو من قائمة الأسعار</div>
+            <div class="mock-table">
+              <div class="mock-row"><span>المزارع</span><span>النوع</span><span>الكمية</span><span>المبلغ</span></div>
+              <div class="mock-row"><span>حسن عبد الله<small>الصبح</small></span><span>توزيع برانيك</span><span>20</span><span>—</span></div>
+              <div class="mock-row"><span>حسن عبد الله<small>فراولة</small></span><span>توريد</span><span>18<small>+ 3.5 كجم فرزة</small></span><span>3,257.63</span></div>
+              <div class="mock-row"><span>محمود السيد<small>كرتونة</small></span><span>توريد</span><span>12</span><span>540.00</span></div>
+              <div class="mock-row"><span>محمود السيد</span><span>برانيك فارغة</span><span>4</span><span>—</span></div>
+            </div>
+          </div>
+          <div class="mock-sum">
+            <div class="mock-total">رصيد حسن عبد الله<strong>له 12,450</strong></div>
+            <div class="mock-field">رصيد البرانيك: معه 2</div>
+            <div class="mock-field">فرق النهارده: 2 برنيكة</div>
+            <div class="mock-pay">حفظ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick facts -->
+  <div class="strip">
+    <div class="wrap">
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-wifi-off"/></svg><p style="margin:0"><strong><span lang="ar">من غير إنترنت</span><span lang="en">No internet needed</span></strong><span><span lang="ar">حتى الترخيص ملف بيوصلك على واتساب</span><span lang="en">Even the licence is a file sent on WhatsApp</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-print"/></svg><p style="margin:0"><strong><span lang="ar">كشف حساب لكل مزارع</span><span lang="en">A statement for every farmer</span></strong><span><span lang="ar">فلوس وبرانيك، جاهز للطباعة</span><span lang="en">Money and crates, ready to print</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-net"/></svg><p style="margin:0"><strong><span lang="ar">جهاز واحد في المخزن</span><span lang="en">One computer at the warehouse</span></strong><span><span lang="ar">على ويندوز 10 و11</span><span lang="en">On Windows 10 and 11</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-shield"/></svg><p style="margin:0"><strong><span lang="ar">بياناتك في أمان</span><span lang="en">Your data is safe</span></strong><span><span lang="ar">نسخة احتياطية كل يوم لوحدها</span><span lang="en">A backup every day, by itself</span></span></p></div>
+    </div>
+  </div>
+
+  <!-- Highlights -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">بدل ملف Excel لكل مزارع</span><span lang="en">Instead of one Excel file per farmer</span></h2>
+        <p><span lang="ar">كل المزارعين في مكان واحد. البرانيك ليها حساب، الأسعار بتتحط لوحدها، والموسم بيتقفل على أرقام مظبوطة.</span><span lang="en">All your farmers in one place. Crates are counted, prices fill themselves in, and the season closes on numbers that add up.</span></p>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">كل برنيكة خرجت ليها حساب</span><span lang="en">Every crate that goes out is counted</span></h3>
+          <p><span lang="ar">سجّل البرانيك اللي خرجت للمزارع الصبح، واللي رجعت مليانة بالتوريد، واللي رجعت فاضية. ميزان يوريك الفرق كل يوم لكل مزارع، ورصيد البرانيك اللي لسه معاه. الكرتونة بتتحسب برنيكة.</span>
+             <span lang="en">Record the crates handed to a farmer in the morning, the ones that come back full with his delivery, and the ones that come back empty. Mizan shows the gap for each farmer every day, and how many crates he still has. A carton counts as a crate.</span></p>
+          <p><span lang="ar">ولو المزارع قال "أنا رجّعت كل حاجة"، اطبعله كشف حسابه: كل يوم فيه برانيك خارجة وراجعة، والأيام اللي فيها فرق متعلّم عليها.</span><span lang="en">If a farmer says he brought everything back, print his statement: every day with crates out and in, and the days with a gap marked.</span></p>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="row"><span class="k"><span lang="ar">المزارع</span><span lang="en">Farmer</span></span><strong>حسن عبد الله</strong></div>
+          <div class="row"><span class="k"><span lang="ar">خرج الصبح</span><span lang="en">Handed out this morning</span></span><span>20</span></div>
+          <div class="row"><span class="k"><span lang="ar">دخل مليان (توريد)</span><span lang="en">Came back full (delivery)</span></span><span>18</span></div>
+          <div class="row"><span class="k"><span lang="ar">فارغ</span><span lang="en">Came back empty</span></span><span>0</span></div>
+          <div class="row"><span class="k"><span lang="ar">الفرق النهارده</span><span lang="en">Today's gap</span></span><span class="tag warn"><span lang="ar">2 برنيكة</span><span lang="en">2 crates</span></span></div>
+          <div class="row"><span class="k"><span lang="ar">رصيد البرانيك</span><span lang="en">Crate balance</span></span><strong><span lang="ar">معه 2</span><span lang="en">He has 2</span></strong></div>
+        </div>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">سعر الأسبوع بيتحط لوحده</span><span lang="en">This week's price fills itself in</span></h3>
+          <p><span lang="ar">حط سعر الكيلو لكل صنف وسعر الكرتونة، ووزن الفاكهة في البرنيكة، وكل واحد بتاريخ يبدأ منه. التوريد بيتسعّر لوحده بسعر يومه، وتقدر تغيّر السعر في أي سطر بإيدك. والأسبوع الجاي انسخ الأسعار لتاريخ جديد وعدّل اللي اتغير بس.</span>
+             <span lang="en">Set the price per kilo for each fruit, the carton price and the fruit weight per crate, each with the date it starts. A delivery is priced from the list for its day, and you can change the price on any line by hand. Next week, copy the prices to a new date and edit only what changed.</span></p>
+          <p><span lang="ar">كل سطر بيحتفظ بسعره، فتغيير السعر بعدين ما بيغيرش حسابات قديمة. والسطر اللي سعره مختلف عن القايمة بيتعلّم عليه عشان تراجعه.</span><span lang="en">Each line keeps its own price, so changing a price later never changes old totals. A line whose price differs from the list is marked so you can check it.</span></p>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="row"><span class="k"><span lang="ar">الصنف</span><span lang="en">Fruit</span></span><strong>فراولة</strong></div>
+          <div class="row"><span class="k"><span lang="ar">سعر الكيلو من السبت</span><span lang="en">Price per kilo from Saturday</span></span><span>12.75 <span lang="ar">ج.م</span><span lang="en">EGP</span></span></div>
+          <div class="row"><span class="k"><span lang="ar">وزن الفاكهة في البرنيكة</span><span lang="en">Fruit weight per crate</span></span><span>14 <span lang="ar">كجم</span><span lang="en">kg</span></span></div>
+          <div class="row"><span class="k"><span lang="ar">توريد: 18 برنيكة + 3.5 كجم فرزة</span><span lang="en">Delivery: 18 crates + 3.5 kg loose</span></span><span>255.5 <span lang="ar">كجم</span><span lang="en">kg</span></span></div>
+          <div class="row"><span class="k"><span lang="ar">المبلغ</span><span lang="en">Amount</span></span><strong>255.5 × 12.75 = 3,257.63</strong></div>
+        </div>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">قفلة الموسم على أرقام مظبوطة</span><span lang="en">Close the season on numbers that add up</span></h3>
+          <p><span lang="ar">قبل ما تقفل، ميزان يوريك قايمة مراجعة: مين لسه معاه برانيك، الأيام اللي فيها توريد ومفيش مرتجع اتسجل، ومين رصيده عليه. تكتب سعر البرنيكة، والبرنامج يحسب على كل مزارع البرانيك اللي معاه، أو يضيفله اللي رجّعه زيادة.</span>
+             <span lang="en">Before you close, Mizan shows a checklist: who still has crates, days with deliveries but no returns entered, and who owes money. You type the price per crate, and the app charges each farmer for the crates he still holds, or credits him for extra crates he brought back.</span></p>
+          <p><span lang="ar">بعدها بياخد نسخة احتياطية خاصة بالقفلة، ويطلعلك تقرير الإغلاق: كشف لكل مزارع برصيده النهائي، وملخص لكل المزارعين. الموسم المقفول بيتقري ويتطبع على طول، بس ما يتعدلش.</span><span lang="en">Then it makes a backup just for the close and gives you the closing report: a statement for each farmer with his final balance, and a summary of all farmers. A closed season can always be read and printed, but not changed.</span></p>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="row"><span class="k"><span lang="ar">مزارعين لسه معاهم برانيك</span><span lang="en">Farmers still holding crates</span></span><span class="tag warn">3</span></div>
+          <div class="row"><span class="k"><span lang="ar">أيام فيها توريد ومفيش مرتجع</span><span lang="en">Days with deliveries, no returns</span></span><span class="tag">0</span></div>
+          <div class="row"><span class="k"><span lang="ar">مزارعين رصيدهم عليهم</span><span lang="en">Farmers who owe money</span></span><span class="tag warn">1</span></div>
+          <div class="row"><span class="k"><span lang="ar">آخر نسخة احتياطية</span><span lang="en">Last backup</span></span><span><span lang="ar">النهارده</span><span lang="en">Today</span></span></div>
+          <div class="row"><span class="k"><span lang="ar">سعر البرنيكة عند الإغلاق</span><span lang="en">Price per crate at close</span></span><strong>35 <span lang="ar">ج.م</span><span lang="en">EGP</span></strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature grid -->
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">كل اللي بتحتاجه لحسابات المزارعين</span><span lang="en">Everything you need for your farmers' accounts</span></h2>
+      </div>
+      <div class="grid">
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-cal"/></svg></span><span lang="ar">اليومية</span><span lang="en">The day page</span></h3>
+          <p><span lang="ar">توزيع برانيك، توريد (برانيك بالوزن وفرزة، أو كرتون بالقطعة)، وبرانيك فارغة. اكتب السطر واضغط Enter، والبرنامج يحفظ ويجهّز اللي بعده.</span><span lang="en">Crates handed out, deliveries (crates by weight plus loose kilos, or cartons by the piece) and empty crates. Type a line and press Enter; it saves and gets ready for the next one.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-undo"/></svg></span><span lang="ar">المرتجع والمستلزمات</span><span lang="en">Returns and supplies</span></h3>
+          <p><span lang="ar">مرتجع المصنع تكتبه على كل مزارع بالبرنيكة أو بالكيلو أو بالكرتونة، بسعر المرتجع. والمستلزمات اللي أخدها تتخصم منه مبلغ واحد.</span><span lang="en">Factory returns go on each farmer by crate, kilo or carton, at the return price. Supplies he took are taken off as one amount.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-check"/></svg></span><span lang="ar">المدفوعات</span><span lang="en">Payments</span></h3>
+          <p><span lang="ar">كل دفعة دفعها المخزن للمزارع بتاريخها، وبتنزل من رصيده على طول.</span><span lang="en">Every payment the warehouse makes to a farmer, with its date, comes off his balance right away.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-users"/></svg></span><span lang="ar">المزارعين وأرصدتهم</span><span lang="en">Farmers and balances</span></h3>
+          <p><span lang="ar">كل مزارع برصيده له ولا عليه ورصيد برانيكه. دوّر بجزء من الاسم، والبحث بيلاقيه حتى لو الاسم مكتوب بأكتر من طريقة.</span><span lang="en">Each farmer with what he's owed or owes and his crate balance. Search with part of the name; it finds him even when the name is spelled more than one way.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-print"/></svg></span><span lang="ar">كشف الحساب</span><span lang="en">Statements</span></h3>
+          <p><span lang="ar">كشف A4 لأي فترة أو للموسم كله، باسم المخزن وتليفونه، فيه الرصيد بعد كل سطر، وحساب البرانيك، ومكان لتوقيع المزارع.</span><span lang="en">An A4 statement for any period or the whole season, with your warehouse's name and phone, the balance after each line, the crate count, and a place for the farmer to sign.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-chart"/></svg></span><span lang="ar">السجل والإجماليات</span><span lang="en">Records and totals</span></h3>
+          <p><span lang="ar">كل الحركات في جدول واحد، تفلترها بالمزارع والتاريخ والصنف والنوع، وتشوف الإجماليات. اطبعها أو طلّعها Excel.</span><span lang="en">Every record in one table. Filter by farmer, date, fruit and kind, and see the totals. Print it or open it in Excel.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-tag"/></svg></span><span lang="ar">الأسعار</span><span lang="en">Prices</span></h3>
+          <p><span lang="ar">سعر التوريد وسعر المرتجع لكل صنف وللكرتونة، بتاريخ يبدأ منه. وأي صنف فاكهة تضيفه، فراولة أو غيرها.</span><span lang="en">Delivery and return prices for each fruit and for cartons, each with a start date. Add any fruit you deal in, strawberries or anything else.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-file"/></svg></span><span lang="ar">سجل التغييرات</span><span lang="en">Change history</span></h3>
+          <p><span lang="ar">أي إضافة أو تعديل أو حذف بيتكتب: إمتى، وكان إيه وبقى إيه. ينفعك لو حصل خلاف مع مزارع.</span><span lang="en">Every add, edit or delete is written down: when, what it was and what it became. Useful if a farmer disputes a number.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-shield"/></svg></span><span lang="ar">نسخة احتياطية</span><span lang="en">Backups</span></h3>
+          <p><span lang="ar">نسخة كل يوم لوحدها (آخر ٣٠ يوم)، ونسخة عند قفلة كل موسم ما بتتمسحش. ومحدش يقدر يفتح بياناتك غير البرنامج.</span><span lang="en">A copy every day by itself (the last 30 days), and one at every season close that is never removed. Only the app can open your data.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">تبدأ في نفس اليوم</span><span lang="en">Start the same day</span></h2>
+      </div>
+      <div class="steps">
+        <div class="card step"><h3><span lang="ar">كلّمنا</span><span lang="en">Talk to us</span></h3>
+          <p><span lang="ar">ابعت بيانات المخزن من الفورم أو على واتساب، ونركّبلك البرنامج عن بُعد ببلاش.</span><span lang="en">Send your warehouse's details with the form or on WhatsApp, and we'll install the app remotely for free.</span></p></div>
+        <div class="card step"><h3><span lang="ar">جرّبه ١٤ يوم</span><span lang="en">Try it for 14 days</span></h3>
+          <p><span lang="ar">ضيف المزارعين والأصناف والأسعار، وابدأ الموسم، وسجّل اليومية زي ما بتعمل على الورق.</span><span lang="en">Add your farmers, fruits and prices, start the season, and enter each day the way you write it on paper.</span></p></div>
+        <div class="card step"><h3><span lang="ar">فعّل اشتراكك</span><span lang="en">Turn on your plan</span></h3>
+          <p><span lang="ar">ابعتلنا بصمة الجهاز من صفحة الترخيص، ونبعتلك ملف ترخيص على واتساب. كل اللي عملته في التجربة بيفضل زي ما هو.</span><span lang="en">Send us the computer's code from the licence page, and we send you a licence file on WhatsApp. Everything from the trial stays as it is.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section class="alt" id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">جهاز واحد، وتركيب ببلاش</span><span lang="en">One computer, free installation</span></h2>
+        <p><span lang="ar">كل ترخيص لجهاز واحد في المخزن. نركّبلك البرنامج عن بُعد ببلاش، أو نيجي لحد عندك.</span><span lang="en">Each licence is for one computer at the warehouse. We install the app remotely for free, or come to you.</span></p>
+      </div>
+      <div class="setup-options">
+        <div class="card setup-option">
+          <h3><span lang="ar">تركيب عن بُعد</span><span lang="en">Remote installation</span> <span class="tag"><span lang="ar">ببلاش</span><span lang="en">Free</span></span></h3>
+          <p><span lang="ar">نتصل بجهازك، ونركّب البرنامج ونشغّله معاك وأنت في مكانك.</span><span lang="en">We connect to your computer, install the app and get it running with you, wherever you are.</span></p>
+        </div>
+        <div class="card setup-option">
+          <h3><span lang="ar">تركيب في المخزن</span><span lang="en">Setup at your warehouse</span> <span class="tag"><span lang="ar">٥٠٠ ج.م</span><span lang="en">500 EGP</span></span></h3>
+          <p><span lang="ar">في إسكندرية أو مدينة السادات: نيجي نركّب البرنامج على جهاز المخزن ونشغّله معاك.</span><span lang="en">In Alexandria or Sadat City: we come and install the app on the warehouse computer and get it running with you.</span></p>
+        </div>
+      </div>
+      <div class="section-head pricing-head">
+        <h2><span lang="ar">تدفع كل قد إيه؟</span><span lang="en">How often do you want to pay?</span></h2>
+        <p><span lang="ar">كل شهر، أو كل سنة، أو مرة واحدة. الأسعار دي لجهاز واحد.</span><span lang="en">Every month, every year, or just once. These prices are for one computer.</span></p>
+      </div>
+      <div class="plans">
+        <div class="card plan">
+          <h3><span lang="ar">شهري</span><span lang="en">Monthly</span></h3>
+          <div class="price"><span lang="ar">٢٩٩ ج.م في الشهر</span><span lang="en">299 EGP a month</span></div>
+          <ul>
+            <li><span lang="ar">كل حاجة في البرنامج والتحديثات</span><span lang="en">Everything in the app, plus updates</span></li>
+            <li><span lang="ar">مساعدة على واتساب</span><span lang="en">Help on WhatsApp</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact"><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+        <div class="card plan">
+          <h3><span lang="ar">سنوي</span><span lang="en">Yearly</span></h3>
+          <div class="price"><span lang="ar">٢٬٩٩٩ ج.م في السنة</span><span lang="en">2,999 EGP a year</span></div>
+          <ul>
+            <li><span lang="ar">كل حاجة في البرنامج والتحديثات</span><span lang="en">Everything in the app, plus updates</span></li>
+            <li><span lang="ar">مساعدة على واتساب</span><span lang="en">Help on WhatsApp</span></li>
+            <li><span lang="ar">أقل من الشهري بـ ٥٨٩ ج.م في السنة</span><span lang="en">589 EGP a year less than monthly</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact"><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+        <div class="card plan featured">
+          <h3><span lang="ar">مدى الحياة</span><span lang="en">Lifetime</span> <span class="tag"><span lang="ar">مرة واحدة</span><span lang="en">Pay once</span></span></h3>
+          <div class="price"><span lang="ar">١٠٬٠٠٠ ج.م مرة واحدة</span><span lang="en">10,000 EGP once</span></div>
+          <ul>
+            <li><span lang="ar">البرنامج بتاعك على طول</span><span lang="en">The app is yours for good</span></li>
+            <li><span lang="ar">دعم وتحديثات لمدة ٦ شهور</span><span lang="en">6 months of support and updates</span></li>
+            <li><span lang="ar">بعدها النسخة اللي عندك تفضل شغالة، ولو عايز الدعم والتحديثات تجددهم بـ ١٬٢٠٠ ج.م في السنة</span><span lang="en">After that your version keeps working; renew support and updates for 1,200 EGP a year if you want</span></li>
+            <li><span lang="ar">ممكن تقسّط: نص المبلغ دلوقتي، والنص التاني في قفلة الموسم (خلال ٤ شهور)</span><span lang="en">Instalments: half now, half at season close (within 4 months)</span></li>
+          </ul>
+          <a class="btn btn-primary" href="#contact"><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+      </div>
+      <div class="card trial-note">
+        <span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-cal"/></svg></span>
+        <p style="margin:0"><span lang="ar"><strong>التجربة ببلاش:</strong> ١٤ يوم بكل حاجة، وبعدها ١٤ يوم تقدر تتفرج وتطبع عشان تقرر براحتك. بياناتك عمرها ما تتمسح، وتقدر في أي وقت تطلّعها Excel أو تاخد نسخة احتياطية منها.</span>
+          <span lang="en"><strong>Free trial:</strong> 14 days with everything, then 14 more days where you can look and print, so you can decide in your own time. Your data is never deleted, and at any time you can export it to Excel or take a backup.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><h2><span lang="ar">أسئلة بتتسأل كتير</span><span lang="en">Common questions</span></h2></div>
+      <div class="faq">
+        <details><summary><span lang="ar">البرنامج محتاج إنترنت؟</span><span lang="en">Does it need the internet?</span></summary>
+          <p><span lang="ar">لأ. كل حاجة شغالة من غير نت، حتى التفعيل: بتبعتلنا بصمة الجهاز ونبعتلك ملف ترخيص على واتساب أو فلاشة.</span>
+             <span lang="en">No. Everything works without it, even turning it on: you send us the computer's code and we send you a licence file on WhatsApp or a USB stick.</span></p></details>
+        <details><summary><span lang="ar">لو الجهاز باظ، الحسابات تضيع؟</span><span lang="en">If the computer breaks, are the accounts lost?</span></summary>
+          <p><span lang="ar">البرنامج بياخد نسخة احتياطية كل يوم لوحده ويحتفظ بآخر ٣٠ يوم، ونسخة عند قفلة كل موسم ما بتتمسحش، وتقدر تنزّل نسخة بإيدك من الإعدادات. المهم تنسخ آخر نسخة على فلاشة كل فترة، لأن لو الهارد باظ النسخ اللي على نفس الجهاز بتروح معاه. على جهاز جديد بنرجّع النسخة ونبعتلك ملف ترخيص للجهاز الجديد.</span>
+             <span lang="en">The app makes a backup every day by itself and keeps the last 30, plus one at every season close that is never removed, and you can download one by hand from the settings. Copy the newest one to a USB stick now and then, because if the hard drive fails, copies on the same computer go with it. On a new computer we restore the copy and send you a licence file for it.</span></p></details>
+        <details><summary><span lang="ar">قفلة الموسم بتحصل إزاي؟</span><span lang="en">How does closing the season work?</span></summary>
+          <p><span lang="ar">من صفحة المواسم: تراجع قايمة المراجعة، تكتب سعر البرنيكة، وتأكد باسم الموسم. البرنامج ياخد نسخة احتياطية، يحسب البرانيك اللي مع كل مزارع (أو اللي رجّعها زيادة)، ويطلع تقرير الإغلاق بالرصيد النهائي لكل مزارع، تطبعه أو تطلّعه Excel. الفلوس بتتسوّى بينك وبين المزارع إيد بإيد، والموسم بيتقفل نهائي ومفيش حاجة بتترحّل للموسم الجديد. القفلة ما بترجعش، فسجّل آخر مرتجع وآخر ورق قبلها.</span>
+             <span lang="en">From the seasons page: review the checklist, type the price per crate and confirm with the season's name. The app makes a backup, charges or credits each farmer for his crates, and produces the closing report with every farmer's final balance, to print or open in Excel. You settle the money with each farmer in person; the season is locked for good and nothing carries over to the new one. A close can't be undone, so enter the last returns and paperwork first.</span></p></details>
+        <details><summary><span lang="ar">أقدر أطبع كشف حساب للمزارع؟</span><span lang="en">Can I print a farmer's statement?</span></summary>
+          <p><span lang="ar">أيوه. كشف A4 لأي فترة أو للموسم كله، فيه كل الحركات والرصيد بعد كل سطر، والبرانيك الخارجة والراجعة، والأيام اللي فيها فرق، ومكان لتوقيع المزارع. وتقدر تخلي الطباعة تطلع على الطابعة على طول من غير نافذة الطباعة.</span>
+             <span lang="en">Yes. An A4 statement for any period or the whole season, with every record, the balance after each line, crates out and in, the days with a gap, and a place for the farmer to sign. You can also set it to print straight to the printer without the print window.</span></p></details>
+        <details><summary><span lang="ar">لو بطّلت أدفع، بياناتي تروح؟</span><span lang="en">If I stop paying, is my data gone?</span></summary>
+          <p><span lang="ar">لأ، عمرها ما تتمسح ولا تتقفل عليك. بعد ما الاشتراك يخلص، ١٤ يوم تقدر تتفرج وتطبع وتطلّع Excel، بس ما تضيفش ولا تعدّل. بعدها تقدر تطلّع بياناتك Excel وتاخد نسخة احتياطية لحد ما تجدد. وأول ما تجدد، كل حاجة بترجع زي ما كانت.</span>
+             <span lang="en">No. It is never deleted or locked away from you. When a plan ends, for 14 days you can look, print and export to Excel, but not add or change anything. After that you can export your data to Excel and take backups until you renew. As soon as you renew, everything is back as it was.</span></p></details>
+        <details><summary><span lang="ar">البرنامج عربي بس؟</span><span lang="en">Is the app only in Arabic?</span></summary>
+          <p><span lang="ar">أيوه. كل الشاشات وكشوف الحساب والتقارير بالعربي.</span>
+             <span lang="en">Yes. All screens, statements and reports are in Arabic.</span></p></details>
+        <details><summary><span lang="ar">ينفع أشغّله على أكتر من جهاز؟</span><span lang="en">Can I use it on more than one computer?</span></summary>
+          <p><span lang="ar">لأ، الترخيص لجهاز واحد. البرنامج معمول لشخص واحد بيسجّل اليومية على جهاز المخزن.</span>
+             <span lang="en">No, a licence is for one computer. The app is made for one person entering the day on the warehouse computer.</span></p></details>
+        <details><summary><span lang="ar">بيشتغل على أي كمبيوتر؟</span><span lang="en">Which computers does it run on?</span></summary>
+          <p><span lang="ar">أي كمبيوتر عليه ويندوز 10 أو 11. مفيش نسخة للموبايل أو الماك.</span>
+             <span lang="en">Any computer with Windows 10 or 11. There's no phone or Mac version.</span></p></details>
+        <details><summary><span lang="ar">عندي ملفات Excel قديمة للمزارعين، أنقلها إزاي؟</span><span lang="en">I have old Excel files for my farmers. Can I bring them in?</span></summary>
+          <p><span lang="ar">البرنامج لسه ما بيقراش ملفات Excel القديمة لوحده. أسهل حاجة تبدأ موسم جديد على ميزان. لو محتاج تنقل حسابات موسم شغال، قولنا في رسالتك ونشوف ملفاتك.</span>
+             <span lang="en">The app can't read your old Excel files by itself yet. The easiest way is to start a new season in Mizan. If you need to move a season that's already running, tell us in your message and we'll look at your files.</span></p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="alt" id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2><span lang="ar">جرّب ميزان ببلاش</span><span lang="en">Try Mizan for free</span></h2>
+        <p style="color:var(--muted)"><span lang="ar">اكتب بياناتك وهتتفتح رسالة واتساب جاهزة. هنرد عليك، ونركّبلك البرنامج، ونساعدك تشغّله.</span>
+          <span lang="en">Fill this in and a ready WhatsApp message opens. We'll reply, install the app for you and help you get started.</span></p>
+        <ul class="checks">
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">١٤ يوم كاملين من غير أي التزام</span><span lang="en">14 full days, no strings attached</span></span></li>
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">تركيب عن بُعد ببلاش</span><span lang="en">Free remote installation</span></span></li>
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">رد سريع على واتساب</span><span lang="en">Quick answers on WhatsApp</span></span></li>
+        </ul>
+      </div>
+      <form id="lead-form" class="card" autocomplete="on" data-product-ar="برنامج ميزان لحسابات المزارعين" data-product-en="Mizan, the farmer accounts app">
+        <div class="fields">
+          <label><span><span lang="ar">اسمك</span><span lang="en">Your name</span></span>
+            <input name="name" required autocomplete="name" data-label-ar="الاسم" data-label-en="Name"></label>
+          <label><span><span lang="ar">اسم المخزن</span><span lang="en">Warehouse name</span></span>
+            <input name="warehouse" required autocomplete="organization" data-label-ar="المخزن" data-label-en="Warehouse"></label>
+          <label><span><span lang="ar">المحافظة أو المدينة</span><span lang="en">City</span></span>
+            <input name="city" autocomplete="address-level2" data-label-ar="المكان" data-label-en="City"></label>
+          <label><span><span lang="ar">بتتعامل مع كام مزارع في الموسم؟</span><span lang="en">Farmers per season</span></span>
+            <select name="farmers" data-label-ar="عدد المزارعين في الموسم" data-label-en="Farmers per season">
+              <option data-ar="أقل من ٢٠" data-en="Fewer than 20">أقل من ٢٠</option>
+              <option data-ar="من ٢٠ لـ ٥٠" data-en="20 to 50">من ٢٠ لـ ٥٠</option>
+              <option data-ar="من ٥٠ لـ ١٠٠" data-en="50 to 100">من ٥٠ لـ ١٠٠</option>
+              <option data-ar="أكتر من ١٠٠" data-en="More than 100">أكتر من ١٠٠</option>
+            </select></label>
+        </div>
+        <label><span><span lang="ar">بتشتغل بإيه دلوقتي؟</span><span lang="en">What do you use now?</span></span>
+          <input name="current" data-label-ar="بيستخدم دلوقتي" data-label-en="Uses now" data-ph-ar="مثلًا: ورق، Excel، برنامج تاني" data-ph-en="e.g. paper, Excel, another app" placeholder="مثلًا: ورق، Excel، برنامج تاني"></label>
+        <label><span><span lang="ar">عايز تقول حاجة؟</span><span lang="en">Anything else?</span></span>
+          <textarea name="note" data-label-ar="ملاحظات" data-label-en="Notes"></textarea></label>
+        <button class="btn btn-wa" type="submit"><svg width="20" height="20"><use href="../assets/icons.svg#i-wa"/></svg><span lang="ar">ابعت على واتساب</span><span lang="en">Send on WhatsApp</span></button>
+        <p id="form-fallback" class="fine" hidden><span lang="ar">رقم الواتساب لسه ما اتحطش في الصفحة دي.</span><span lang="en">The WhatsApp number isn't on this page yet.</span></p>
+        <p class="fine" style="margin:0"><span lang="ar">الموقع مش بيحفظ أي حاجة. البيانات بتروح في رسالة واتساب أنت اللي بتبعتها.</span><span lang="en">This site saves nothing. Your details go into a WhatsApp message that you send yourself.</span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> ebraheem.dev</span>
+    <a href="../" style="color:inherit"><span lang="ar">كل البرامج</span><span lang="en">All apps</span></a>
+  </div>
+</footer>
+
+<a class="wa-float" href="#contact" data-wa data-src="float" data-wa-ar="السلام عليكم، عايز أعرف أكتر عن برنامج ميزان لحسابات المزارعين." data-wa-en="Hello, I'd like to know more about Mizan, the farmer accounts app." aria-label="WhatsApp">
+  <svg width="28" height="28"><use href="../assets/icons.svg#i-wa"/></svg></a>
+
+<script src="../assets/site.js?v=20261219"></script>
+</body>
+</html>

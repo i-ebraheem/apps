@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-ar="أنفيل ERP | برنامج لمصانع وورش المعادن: مخازن بالكيلو والعدد وتكلفة كل شغلانة" data-en="Anvil ERP | For metal fabrication shops: stock by kg and piece, and the cost of every job">أنفيل ERP | برنامج لمصانع وورش المعادن: مخازن بالكيلو والعدد وتكلفة كل شغلانة</title>
+  <meta name="description" content="أنفيل ERP: برنامج لمصانع وورش تشكيل المعادن في مصر: مبيعات ومشتريات، مخازن بالكيلو وبالعدد في كذا مكان، تصنيع بتكلفة كل أمر شغل، جودة وصيانة، حسابات قيد مزدوج، ومرتبات. بالعربي والإنجليزي، على جهاز واحد أو سيرفر، وعدد المستخدمين مفتوح. جرّبه ببلاش ٣٠ يوم.">
+  <meta name="theme-color" content="#b45309">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta property="og:title" content="أنفيل ERP، برنامج لمصانع وورش المعادن: مخازن بالكيلو والعدد وتكلفة كل شغلانة">
+  <meta property="og:description" content="المخازن بالكيلو وبالعدد، تكلفة كل أمر شغل، الخردة، حسابات العملاء والمرتبات في برنامج واحد. عدد المستخدمين مفتوح. جرّبه ببلاش ٣٠ يوم.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://apps.ebraheem.dev/erp/">
+  <meta property="og:image" content="https://apps.ebraheem.dev/erp/screens/dashboard-ar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=20261213">
+  <style>
+    /* Anvil brand: amber, like the app's logo. Light: white on #b45309 = 5.0:1. Dark: dark text on #f5a524 = 9.4:1. */
+    body.anvil { --brand: #b45309; --brand-strong: #92400e; --brand-soft: #fdf0dc; --on-brand: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) body.anvil { --brand: #f5a524; --brand-strong: #fcc66b; --brand-soft: #3a2a12; --on-brand: #1a1206; }
+    }
+    :root[data-theme="dark"] body.anvil { --brand: #f5a524; --brand-strong: #fcc66b; --brand-soft: #3a2a12; --on-brand: #1a1206; }
+    /* Real screenshots (demo data) in place of the drawn picture */
+    .shot { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+    .shot img { width: 100%; height: auto; }
+  </style>
+</head>
+<body data-page="anvil" class="anvil">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../">
+      <span class="logo-mark"><svg width="20" height="20"><use href="../assets/icons.svg#i-grid"/></svg></span>
+      <span><span lang="ar">برامج إبراهيم</span><span lang="en">Ebraheem Apps</span></span>
+    </a>
+    <nav class="nav" aria-label="sections">
+      <a href="#features"><span lang="ar">بيعمل إيه</span><span lang="en">What it does</span></a>
+      <a href="#plans"><span lang="ar">الاشتراك</span><span lang="en">Plans</span></a>
+      <a href="#faq"><span lang="ar">أسئلة</span><span lang="en">Questions</span></a>
+      <a href="#contact"><span lang="ar">كلّمنا</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" data-toggle-lang type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+      <button class="icon-btn" data-toggle-theme type="button" aria-label="theme"><svg width="18" height="18"><use href="../assets/icons.svg#i-moon"/></svg></button>
+      <a class="btn btn-primary btn-sm" href="#contact"><span lang="ar">جرّب ببلاش</span><span lang="en">Try it free</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <a class="crumb" href="../"><svg width="16" height="16"><use href="../assets/icons.svg#i-grid"/></svg><span lang="ar">كل البرامج</span><span lang="en">All apps</span></a>
+        <div><span class="eyebrow"><svg width="16" height="16"><use href="../assets/icons.svg#i-chart"/></svg>
+          <span lang="ar">أنفيل ERP: برنامج مصانع وورش المعادن</span><span lang="en">Anvil ERP: for metal fabrication shops</span></span></div>
+        <h1>
+          <span lang="ar">أنفيل ERP، برنامج بيعرّفك <em>كل شغلانة كلفتك كام</em>، والحديد اللي عندك بالكيلو وبالعدد</span>
+          <span lang="en">Anvil ERP shows you <em>what every job really cost</em>, and keeps your steel by the kilo and by the piece</span>
+        </h1>
+        <p class="lead">
+          <span lang="ar">للورش والمصانع اللي بتشكّل وتصنّع المعادن في مصر. المبيعات والمشتريات، المخازن، التصنيع، الجودة والصيانة، الحسابات، والمرتبات في برنامج واحد بالعربي. يشتغل على جهاز ويندوز واحد من غير إنترنت، أو على سيرفر وكل اللي في المصنع يدخلوا عليه.</span>
+          <span lang="en">For workshops and factories in Egypt that shape and fabricate metal. Sales, purchasing, stock, manufacturing, quality and maintenance, accounting and payroll in one app, in Arabic and English. Runs on one Windows computer without the internet, or on a server that everyone in the factory can use.</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact"><span lang="ar">جرّبه ببلاش ٣٠ يوم</span><span lang="en">Try it free for 30 days</span></a>
+          <a class="btn btn-wa" href="#contact" data-wa data-src="hero" data-wa-ar="السلام عليكم، عايز أعرف أكتر عن برنامج أنفيل ERP للمصانع." data-wa-en="Hello, I'd like to know more about Anvil ERP for factories.">
+            <svg width="20" height="20"><use href="../assets/icons.svg#i-wa"/></svg><span lang="ar">كلّمنا واتساب</span><span lang="en">WhatsApp us</span></a>
+        </div>
+        <p class="fine"><span lang="ar">من غير ما تدفع حاجة في التجربة. السعر للشركة كلها، وعدد المستخدمين مفتوح.</span><span lang="en">Nothing to pay during the trial. One price for the whole company, with as many users as you need.</span></p>
+      </div>
+
+      <!-- Real screenshot from the built-in demo data (fictional company) -->
+      <figure class="shot">
+        <img lang="ar" src="screens/dashboard-ar.jpg" width="1440" height="900" loading="lazy" alt="الشاشة الرئيسية في أنفيل ERP بالعربي: الإيرادات، مستحقات العملاء، النقدية، قيمة المخزون، الإنتاج بالكيلو، والتنبيهات (بيانات تجريبية)">
+        <img lang="en" src="screens/dashboard.jpg" width="1440" height="900" loading="lazy" alt="Anvil ERP home screen: revenue, receivables, cash, stock value, production in kg and alerts (demo data)">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Quick facts -->
+  <div class="strip">
+    <div class="wrap">
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-wifi-off"/></svg><p style="margin:0"><strong><span lang="ar">من غير إنترنت</span><span lang="en">No internet needed</span></strong><span><span lang="ar">نسخة الجهاز الواحد كلها في ملف واحد</span><span lang="en">The one-computer version is a single file</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-tag"/></svg><p style="margin:0"><strong><span lang="ar">بالكيلو وبالعدد</span><span lang="en">By kg and by piece</span></strong><span><span lang="ar">في كل مخزن ومكان عندك</span><span lang="en">In every store and location you have</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-users"/></svg><p style="margin:0"><strong><span lang="ar">مستخدمين من غير حد</span><span lang="en">Unlimited users</span></strong><span><span lang="ar">السعر للشركة، مش للفرد</span><span lang="en">Priced per company, not per person</span></span></p></div>
+      <div><svg width="28" height="28"><use href="../assets/icons.svg#i-shield"/></svg><p style="margin:0"><strong><span lang="ar">بياناتك بتاعتك</span><span lang="en">Your data is yours</span></strong><span><span lang="ar">عمرها ما تتقفل ولا تتمسح</span><span lang="en">Never locked, never deleted</span></span></p></div>
+    </div>
+  </div>
+
+  <!-- Highlights -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">معمول عشان مشاكل ورش ومصانع المعادن في مصر</span><span lang="en">Made for the everyday problems of metal shops in Egypt</span></h2>
+        <p><span lang="ar">الصاج بيتشترى بالكيلو ويتباع بالقطعة، الهالك والخردة بيضيعوا في النص، ومحدش عارف الأوردر كسب كام بجد. البرنامج بيمسك ده كله.</span><span lang="en">Sheet is bought by the kilo and sold by the piece, scrap disappears along the way, and nobody knows what an order really made. The app keeps track of all of it.</span></p>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">الحديد بالكيلو وبالعدد، في كل مخزن</span><span lang="en">Steel by kg and by piece, in every location</span></h3>
+          <p><span lang="ar">كل صنف بيتسجل بوزنه وعدد قطعه مع بعض. المخزن، الورشة، المعرض، وساحة الخردة، كل مكان ليه رصيده. التحويل بين الأماكن، الجرد، والتسويات كلها بتتسجل، وكارت الصنف بيوريك كل حركة حصلت عليه.</span>
+             <span lang="en">Every item is kept by weight and piece count together. The warehouse, the workshop, the showroom and the scrap yard each have their own balance. Transfers, counts and adjustments are all recorded, and the stock card shows every movement of an item.</span></p>
+          <p><span lang="ar">وتعرف قيمة المخزون النهارده أو في أي يوم فات، والبرنامج بينبهك بالأصناف اللي قربت تخلص ويقترح تشتري إيه.</span><span lang="en">See what your stock is worth today or on any past date. The app warns you about items running low and suggests what to buy.</span></p>
+        </div>
+        <figure class="shot">
+          <img lang="ar" src="screens/inventory.jpg" width="1440" height="900" loading="lazy" alt="شاشة المخازن: قيمة المخزون، الرصيد بالكيلو والقيمة في المخزن الرئيسي وساحة الخردة، وآخر الحركات (بيانات تجريبية)">
+          <img lang="en" src="screens/inventory.jpg" width="1440" height="900" loading="lazy" alt="Inventory screen: stock value, kg and value in the main warehouse and the scrap yard, and recent moves (demo data)">
+        </figure>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">تعرف كل أمر شغل كلفك كام</span><span lang="en">Know what every job cost you</span></h3>
+          <p><span lang="ar">العامل على الماكينة بيسجل الخامة اللي سحبها، والإنتاج، والخردة، والهالك، لكل ماكينة ووردية. التكلفة بتتجمع على أمر الشغل، ولما يخلص البرنامج بيضيف الأجور والمصاريف غير المباشرة ويحدّث تكلفة المنتج.</span>
+             <span lang="en">The operator at the machine records the material used, the output, the scrap and the waste, for each machine and shift. Costs build up on the job, and when it finishes the app adds labour and overhead and updates the product's cost.</span></p>
+          <p><span lang="ar">وتشوف نسبة الهالك والإنتاجية لكل منتج وماكينة وعامل ووردية. ولو العميل جايب الخامة بتاعته، فيه أمر تشغيل لحساب العميل.</span><span lang="en">See scrap rate and yield by product, machine, operator and shift. If the customer brings their own metal, there's a toll-processing order for that.</span></p>
+        </div>
+        <figure class="shot">
+          <img lang="ar" src="screens/shopfloor.jpg" width="1440" height="900" loading="lazy" alt="شاشة أرضية المصنع: أوامر الشغل على الماكينات، المخطط والمنتج والمستهلك والخردة بالكيلو، وأزرار تسجيل الخامة والإنتاج والخردة والهالك (بيانات تجريبية)">
+          <img lang="en" src="screens/shopfloor.jpg" width="1440" height="900" loading="lazy" alt="Shop floor screen: jobs per machine, planned, produced, consumed and scrap in kg, with buttons to record material, output, scrap and waste (demo data)">
+        </figure>
+      </div>
+
+      <div class="highlight">
+        <div>
+          <h3><span lang="ar">الحسابات بتتعمل لوحدها</span><span lang="en">The books keep themselves</span></h3>
+          <p><span lang="ar">كل خطوة، من الشراء للإنتاج للتسليم للتحصيل، بتعمل حركة المخزن والقيد بتاعها لوحدها. محدش بيكتب قيود بإيده، وميزان المراجعة دايمًا متزن.</span>
+             <span lang="en">Every step, from buying to production to delivery to collecting payment, posts its own stock move and journal entry. Nobody types entries by hand, and the trial balance always balances.</span></p>
+          <p><span lang="ar">حساب كل عميل ومورد، المتأخرات، الشيكات، والمصاريف قدامك. والمحاسب يلاقي ميزان المراجعة، الأرباح والخسائر، الميزانية، دفتر الأستاذ، وتقرير ضريبة القيمة المضافة.</span><span lang="en">Every customer and supplier account, overdue amounts, cheques and expenses are in front of you. Your accountant gets the trial balance, profit and loss, balance sheet, general ledger and the VAT report.</span></p>
+        </div>
+        <figure class="shot">
+          <img lang="ar" src="screens/profit-loss.jpg" width="1440" height="900" loading="lazy" alt="تقرير الأرباح والخسائر: الإيرادات، تكلفة البضاعة، خسارة الخردة والهالك، والمصاريف (بيانات تجريبية)">
+          <img lang="en" src="screens/profit-loss.jpg" width="1440" height="900" loading="lazy" alt="Profit and loss report: revenue, cost of goods sold, scrap and waste loss, and expenses (demo data)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature grid -->
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">كل اللي المصنع محتاجه في برنامج واحد</span><span lang="en">Everything the factory needs in one app</span></h2>
+      </div>
+      <div class="grid">
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-tag"/></svg></span><span lang="ar">المبيعات</span><span lang="en">Sales</span></h3>
+          <p><span lang="ar">عرض سعر، أمر بيع، تسليم على دفعات، وفاتورة. السعر بالكيلو أو بالقطعة، بقوائم أسعار وخصومات، والبرنامج بيوقف العميل اللي عدّى حد الائتمان.</span><span lang="en">Quotation, order, partial deliveries and invoice. Price by kg or by piece, with price lists and discounts, and the app stops customers who go over their credit limit.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-cart"/></svg></span><span lang="ar">المشتريات والموردين</span><span lang="en">Purchasing and suppliers</span></h3>
+          <p><span lang="ar">طلب شراء بموافقة، أمر شراء لكل مورد، استلام على دفعات، وفاتورة المورد. متوسط التكلفة بيتحدث مع كل استلام.</span><span lang="en">Purchase requests with approval, an order per supplier, partial receipts and supplier bills. Average cost updates with every receipt.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-grid"/></svg></span><span lang="ar">المخازن</span><span lang="en">Stock</span></h3>
+          <p><span lang="ar">كذا مكان، بالكيلو وبالعدد. تحويلات، تسويات، خردة، جرد، كارت صنف، وقيمة المخزون في أي تاريخ.</span><span lang="en">Several locations, by kg and by piece. Transfers, adjustments, scrap, counts, stock cards and stock value on any date.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-cal"/></svg></span><span lang="ar">التصنيع</span><span lang="en">Manufacturing</span></h3>
+          <p><span lang="ar">الماكينات، مكونات كل منتج والهالك المتوقع، أوامر الشغل، شاشة أرضية المصنع، لوحة تخطيط، وتكلفة كل أمر.</span><span lang="en">Machines, bills of materials with expected scrap, manufacturing orders, a shop-floor screen, a planning board, and the cost of every job.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-alert"/></svg></span><span lang="ar">الجودة والصيانة</span><span lang="en">Quality and maintenance</span></h3>
+          <p><span lang="ar">فحص الجودة، تسجيل وقفات الماكينات، وصيانة دورية وطارئة لكل ماكينة.</span><span lang="en">Quality checks, machine downtime, and planned and breakdown maintenance for each machine.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-file"/></svg></span><span lang="ar">الحسابات</span><span lang="en">Accounting</span></h3>
+          <p><span lang="ar">دليل حسابات مصري بالعربي والإنجليزي، قيود لوحدها، تحصيل ودفع على الفواتير، شيكات، مصاريف، وقفل الفترات بعد ما تتقفل.</span><span lang="en">An Egyptian chart of accounts in Arabic and English, automatic entries, payments matched to invoices, cheques, expenses, and locking periods once they're closed.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-users"/></svg></span><span lang="ar">الموظفين والمرتبات</span><span lang="en">Staff and payroll</span></h3>
+          <p><span lang="ar">الحضور (أو ملف من جهاز البصمة)، الورديات، الإجازات، السلف بالأقساط، المكافآت والجزاءات، والتأمينات. المرتب بيطلع بقسيمة وبيتقيد في الحسابات.</span><span lang="en">Attendance (or a file from the fingerprint device), shifts, leave, advances paid back in instalments, bonuses and penalties, and social insurance. Payroll makes payslips and posts to the books.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-chart"/></svg></span><span lang="ar">التقارير والتحليلات</span><span lang="en">Reports and analysis</span></h3>
+          <p><span lang="ar">المبيعات والمشتريات والمكسب حسب العميل أو الصنف أو الخامة أو المدينة أو الشهر، والإنتاجية والهالك حسب الماكينة والعامل. وأي جدول تطلعه Excel.</span><span lang="en">Sales, purchases and margin by customer, item, material, city or month, and yield and scrap by machine and operator. Any list opens in Excel.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-print"/></svg></span><span lang="ar">طباعة</span><span lang="en">Printing</span></h3>
+          <p><span lang="ar">عروض الأسعار، الأوامر، الفواتير، كشوف الحساب، وقسائم المرتبات بلوجو شركتك ورقمها الضريبي.</span><span lang="en">Quotations, orders, invoices, statements and payslips print with your company's logo and tax number.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-shield"/></svg></span><span lang="ar">مين يشوف إيه</span><span lang="en">Who sees what</span></h3>
+          <p><span lang="ar">كل موظف بدوره: محاسب، مبيعات، مشتريات، مخزن، إنتاج، موارد بشرية، أو مدير. كل واحد يشوف شغله بس، وكل تعديل بيتسجل.</span><span lang="en">Each person gets a role: accountant, sales, purchasing, warehouse, production, HR or manager. Everyone sees only their part, and every change is logged.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-undo"/></svg></span><span lang="ar">انقل من Excel</span><span lang="en">Move in from Excel</span></h3>
+          <p><span lang="ar">العملاء والموردين، الأصناف، رصيد المخزن، والأرصدة الافتتاحية من ملفات Excel. البرنامج بيراجع كل سطر قبل ما يحفظ.</span><span lang="en">Customers and suppliers, items, opening stock and opening balances from Excel files. The app checks every row before saving anything.</span></p></div>
+        <div class="card"><h3><span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-refresh"/></svg></span><span lang="ar">نسخة احتياطية</span><span lang="en">Backups</span></h3>
+          <p><span lang="ar">نسخة كل يوم لوحدها، ونسخة قبل أي تحديث، وبيحتفظ بآخر ٣٠ نسخة. وتقدر تاخد نسخة بإيدك في أي وقت.</span><span lang="en">A copy every day by itself and one before every update, keeping the last 30. You can take one by hand at any time.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">إزاي تبدأ</span><span lang="en">How to start</span></h2>
+      </div>
+      <div class="steps">
+        <div class="card step"><h3><span lang="ar">كلّمنا</span><span lang="en">Talk to us</span></h3>
+          <p><span lang="ar">ابعت بيانات مصنعك من الفورم أو على واتساب. ولو في مدينة السادات أو إسكندرية، نجيلك المصنع ونشوف شغلك على الطبيعة.</span><span lang="en">Send your factory's details with the form or on WhatsApp. In Sadat City or Alexandria, we can visit and see how you work.</span></p></div>
+        <div class="card step"><h3><span lang="ar">جرّبه ٣٠ يوم</span><span lang="en">Try it for 30 days</span></h3>
+          <p><span lang="ar">شغّله على جهاز واحد، أو على سيرفر والموظفين يدخلوا عليه. فيه بيانات تجريبية لمصنع وهمي تتعلم عليها، ونساعدك تنقل بياناتك من Excel.</span><span lang="en">Run it on one computer, or on a server your staff connect to. There's demo data for a made-up factory to learn on, and we help you move your data in from Excel.</span></p></div>
+        <div class="card step"><h3><span lang="ar">فعّل اشتراكك</span><span lang="en">Turn on your plan</span></h3>
+          <p><span lang="ar">بملف ترخيص صغير نبعتهولك، من غير إنترنت. واللي دخلته في التجربة بيفضل زي ما هو.</span><span lang="en">With a small licence file we send you, no internet needed. What you entered during the trial stays as it is.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section class="alt" id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span lang="ar">جهاز واحد ولا المصنع كله؟</span><span lang="en">One computer or the whole factory?</span></h2>
+        <p><span lang="ar">نفس البرنامج ونفس السعر في الحالتين. اختار اللي يناسب شغلك.</span><span lang="en">Same app and same price either way. Choose what suits how you work.</span></p>
+      </div>
+      <div class="setup-options">
+        <div class="card setup-option">
+          <h3><span lang="ar">جهاز واحد</span><span lang="en">One computer</span></h3>
+          <p><span lang="ar">ملف واحد على كمبيوتر ويندوز، والبيانات جنبه على نفس الجهاز. مش محتاج سيرفر ولا شبكة ولا إنترنت. مناسب لو واحد أو اتنين بيشتغلوا على نفس الجهاز.</span><span lang="en">One file on a Windows computer, with the data next to it on the same machine. No server, network or internet needed. Right for you if one or two people work on that computer.</span></p>
+        </div>
+        <div class="card setup-option">
+          <h3><span lang="ar">سيرفر وأجهزة كتير</span><span lang="en">Server + many users</span></h3>
+          <p><span lang="ar">البيانات على سيرفر، والموظفين يدخلوا عليه في نفس الوقت من البرنامج المكتبي أو من المتصفح: المحاسب في المكتب، أمين المخزن في المخزن، والعامل على شاشة أرضية المصنع.</span><span lang="en">The data is on a server, and staff work on it at the same time from the desktop app or a browser: the accountant in the office, the storekeeper in the warehouse, the operator on the shop-floor screen.</span></p>
+        </div>
+      </div>
+      <div class="section-head pricing-head">
+        <h2><span lang="ar">تدفع كل قد إيه؟</span><span lang="en">How often do you want to pay?</span></h2>
+        <p><span lang="ar">كل شهر، أو كل سنة، أو مرة واحدة. <strong>السعر للشركة كلها، وعدد المستخدمين مفتوح</strong>: ضيف كل موظفينك من غير ما تدفع جنيه زيادة. شركة تانية أو تركيبة زيادة، سعرها بالاتفاق.</span><span lang="en">Every month, every year, or just once. <strong>One price covers the whole company, with unlimited users</strong>: add all your staff without paying a pound more. A second company or installation is priced on request.</span></p>
+      </div>
+      <div class="plans">
+        <div class="card plan">
+          <h3><span lang="ar">شهري</span><span lang="en">Monthly</span></h3>
+          <div class="price"><span lang="ar">٢٬٥٠٠ ج.م في الشهر</span><span lang="en">2,500 EGP a month</span></div>
+          <ul>
+            <li><span lang="ar">التركيب والتدريب: ٧٬٥٠٠ ج.م مرة واحدة</span><span lang="en">Setup and training: 7,500 EGP once</span></li>
+            <li><span lang="ar">أقل مدة ٦ شهور</span><span lang="en">6-month minimum</span></li>
+            <li><span lang="ar">كل حاجة في البرنامج والتحديثات</span><span lang="en">Everything in the app, plus updates</span></li>
+            <li><span lang="ar">مساعدة على واتساب</span><span lang="en">Help on WhatsApp</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-wa data-src="plans-monthly" data-wa-ar="السلام عليكم، مهتم بالاشتراك الشهري في أنفيل ERP." data-wa-en="Hello, I'm interested in the monthly plan for Anvil ERP."><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+        <div class="card plan featured">
+          <h3><span lang="ar">سنوي</span><span lang="en">Yearly</span> <span class="tag"><span lang="ar">الأوفر</span><span lang="en">Saves most</span></span></h3>
+          <div class="price"><span lang="ar">٢٥٬٠٠٠ ج.م في السنة</span><span lang="en">25,000 EGP a year</span></div>
+          <ul>
+            <li><span lang="ar">التركيب والتدريب: ٧٬٥٠٠ ج.م مرة واحدة</span><span lang="en">Setup and training: 7,500 EGP once</span></li>
+            <li><span lang="ar">كل حاجة في البرنامج والتحديثات</span><span lang="en">Everything in the app, plus updates</span></li>
+            <li><span lang="ar">مساعدة على واتساب</span><span lang="en">Help on WhatsApp</span></li>
+            <li><span lang="ar">نساعدك تنقل بياناتك من Excel</span><span lang="en">We help you move your data in from Excel</span></li>
+          </ul>
+          <a class="btn btn-primary" href="#contact" data-wa data-src="plans-yearly" data-wa-ar="السلام عليكم، مهتم بالاشتراك السنوي في أنفيل ERP." data-wa-en="Hello, I'm interested in the yearly plan for Anvil ERP."><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+        <div class="card plan">
+          <h3><span lang="ar">مدى الحياة</span><span lang="en">Lifetime</span></h3>
+          <div class="price"><span lang="ar">٧٥٬٠٠٠ ج.م مرة واحدة</span><span lang="en">75,000 EGP once</span></div>
+          <ul>
+            <li><span lang="ar">البرنامج بتاعك على طول</span><span lang="en">The app is yours for good</span></li>
+            <li><span lang="ar">التركيب والتدريب في المصنع، ودعم وتحديثات لمدة ٦ شهور، كله ضمن السعر</span><span lang="en">Setup, on-site training, and 6 months of support and updates, all included</span></li>
+            <li><span lang="ar">بعدها تجدد الدعم والتحديثات بـ ٩٬٠٠٠ ج.م في السنة لو حبيت</span><span lang="en">After that, renew support and updates for 9,000 EGP a year if you want</span></li>
+            <li><span lang="ar">ممكن تقسّط: ٢٢٬٥٠٠ ج.م عند التعاقد، و٢٢٬٥٠٠ ج.م لما البرنامج يشتغل عندك، والباقي (٣٠٬٠٠٠ ج.م) على ٤ شهور</span><span lang="en">Instalments: 22,500 EGP at signing, 22,500 EGP at go-live, and the rest (30,000 EGP) over 4 months</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-wa data-src="plans-lifetime" data-wa-ar="السلام عليكم، مهتم بنسخة أنفيل ERP مدى الحياة." data-wa-en="Hello, I'm interested in the lifetime licence for Anvil ERP."><span lang="ar">اطلبه</span><span lang="en">Get it</span></a>
+        </div>
+      </div>
+      <div class="card trial-note">
+        <span class="ico"><svg width="20" height="20"><use href="../assets/icons.svg#i-cal"/></svg></span>
+        <p style="margin:0"><span lang="ar"><strong>التجربة ببلاش:</strong> ٣٠ يوم بكل حاجة. بعدها، أو لو الاشتراك خلص، البرنامج بيبقى للفرجة بس: تفتح أي مستند، تطلع التقارير، تطبع، تطلع Excel، وتاخد نسخة احتياطية. بياناتك عمرها ما تتقفل ولا تتمسح.</span>
+          <span lang="en"><strong>Free trial:</strong> 30 days with everything. After that, or if a plan runs out, the app becomes read-only: you can open any document, run reports, print, export to Excel and take backups. Your data is never locked away or deleted.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><h2><span lang="ar">أسئلة بتتسأل كتير</span><span lang="en">Common questions</span></h2></div>
+      <div class="faq">
+        <details><summary><span lang="ar">البرنامج محتاج إنترنت؟</span><span lang="en">Does it need the internet?</span></summary>
+          <p><span lang="ar">لأ. نسخة الجهاز الواحد كلها جوه ملف واحد على الكمبيوتر، ومش محتاجة نت ولا شبكة، والتفعيل بملف من غير نت. في نسخة السيرفر، الأجهزة بتتوصل بالسيرفر على شبكة المصنع، أو على النت لو السيرفر بره المصنع.</span>
+             <span lang="en">No. The one-computer version lives in a single file on the computer and needs no internet or network, and activation is done with a file, offline. With the server version, computers connect to the server over the factory's network, or over the internet if the server is outside the factory.</span></p></details>
+        <details><summary><span lang="ar">كام واحد يقدر يشتغل عليه؟</span><span lang="en">How many people can use it?</span></summary>
+          <p><span lang="ar">مفيش حد. السعر للشركة، وتضيف كل موظفينك من غير زيادة. كل واحد ليه حسابه ودوره، ويشوف الجزء بتاعه بس. لو أكتر من واحد هيشتغلوا في نفس الوقت من أماكن مختلفة، يبقى نسخة السيرفر.</span>
+             <span lang="en">There's no limit. The price is per company, and you add all your staff at no extra cost. Each person has their own login and role, and sees only their part. If several people will work at the same time from different places, use the server version.</span></p></details>
+        <details><summary><span lang="ar">المحاسب بتاعي يقدر يشتغل عليه؟</span><span lang="en">Can my accountant use it?</span></summary>
+          <p><span lang="ar">أيوه، وفيه دور جاهز للمحاسب. دليل الحسابات مصري، والقيود بتتعمل لوحدها من المبيعات والمشتريات والإنتاج والمرتبات. المحاسب يلاقي ميزان المراجعة، الأرباح والخسائر، الميزانية، دفتر الأستاذ، كشوف حساب العملاء والموردين، أعمار الديون، دفتر النقدية، وتقرير ضريبة القيمة المضافة، ويقفل الشهر بعد ما يخلص. وأي تقرير يطلع Excel.</span>
+             <span lang="en">Yes, and there's a ready-made accountant role. The chart of accounts is Egyptian, and entries are made by themselves from sales, purchasing, production and payroll. Your accountant gets the trial balance, profit and loss, balance sheet, general ledger, customer and supplier statements, aging, cash book and the VAT report, and can lock a month once it's closed. Any report opens in Excel.</span></p></details>
+        <details><summary><span lang="ar">أنا شغال على Excel، أنقل بياناتي إزاي؟</span><span lang="en">I work in Excel. How do I move my data in?</span></summary>
+          <p><span lang="ar">البرنامج فيه نماذج Excel جاهزة للعملاء والموردين، الأصناف، رصيد المخزن، أرصدة العملاء والموردين، وأرصدة الحسابات. العناوين ممكن تبقى بالعربي، والأرقام العربي تتقري عادي. البرنامج بيراجع كل سطر ويوريك الغلط قبل ما يحفظ، والملف يا يدخل كله يا ميدخلش خالص. وإحنا بنساعدك في ده وقت التركيب.</span>
+             <span lang="en">The app has ready Excel templates for customers and suppliers, items, opening stock, customer and supplier balances, and account balances. Column headers can be in Arabic, and Arabic digits are read fine. The app checks every row and shows you any mistake before saving, and a file goes in completely or not at all. We help with this during setup.</span></p></details>
+        <details><summary><span lang="ar">بيشتغل على أي كمبيوتر؟</span><span lang="en">Which computers does it run on?</span></summary>
+          <p><span lang="ar">البرنامج المكتبي على أي كمبيوتر ويندوز 10 أو 11، ملف واحد ومش محتاج تثبّت حاجة تانية. في نسخة السيرفر، الموظفين يدخلوا من البرنامج المكتبي أو من المتصفح، وشاشة أرضية المصنع معمولة تتفتح على تابلت جنب الماكينة.</span>
+             <span lang="en">The desktop app runs on any Windows 10 or 11 computer. It's one file, with nothing else to install. With the server version, staff use the desktop app or a browser, and the shop-floor screen is made to open on a tablet next to the machine.</span></p></details>
+        <details><summary><span lang="ar">لو بطّلت أدفع، بياناتي تروح فين؟</span><span lang="en">What if I stop paying?</span></summary>
+          <p><span lang="ar">ولا حاجة بتتمسح. لو الاشتراك الشهري أو السنوي خلص، البرنامج بيبقى للفرجة بس: تدخل، تفتح أي مستند، تطلع التقارير، تطبع، تطلع Excel، وتاخد نسخة احتياطية، لحد ما تجدد. ولو اشتريت مدى الحياة، البرنامج يفضل شغال على طول بالنسخة اللي عندك، والتجديد بيبقى بس لو عايز التحديثات الجديدة والدعم.</span>
+             <span lang="en">Nothing is deleted. If a monthly or yearly plan runs out, the app becomes read-only: you can sign in, open any document, run reports, print, export to Excel and take backups until you renew. With a lifetime licence, the app keeps working for good on the version you have; renewing is only for new updates and support.</span></p></details>
+        <details><summary><span lang="ar">بيعمل الفاتورة الإلكترونية بتاعة مصلحة الضرايب؟</span><span lang="en">Does it do the Tax Authority's e-invoicing?</span></summary>
+          <p><span lang="ar">الفاتورة الإلكترونية لمصلحة الضرايب لسه ما اتعتمدتش، وهتنزلك ببلاش أول ما تتعتمد، من غير أي زيادة في السعر. لحد كده، الفواتير بتطلع وتتطبع عادي بضريبة القيمة المضافة ١٤٪ ورقمك الضريبي.</span>
+             <span lang="en">Tax Authority (ETA) e-invoicing isn't certified yet. It's included at no extra cost once it is. Until then, invoices are made and printed as usual with 14% VAT and your tax number.</span></p></details>
+        <details><summary><span lang="ar">بياناتي في أمان؟</span><span lang="en">Is my data safe?</span></summary>
+          <p><span lang="ar">بياناتك على جهازك أو السيرفر بتاعك. فيه نسخة احتياطية كل يوم ونسخة قبل أي تحديث، وكل موظف بيشوف اللي مسموح له بيه بس، وكل تعديل بيتسجل باسم اللي عمله.</span>
+             <span lang="en">Your data is on your own computer or server. There's a backup every day and one before every update, each person sees only what they're allowed to, and every change is logged with who made it.</span></p></details>
+        <details><summary><span lang="ar">ممكن تيجوا المصنع؟</span><span lang="en">Can you come to the factory?</span></summary>
+          <p><span lang="ar">أيوه، في مدينة السادات وإسكندرية بنجيلك المصنع: نشوف شغلك، نركّب البرنامج، وندرّب الموظفين. في أي مكان تاني، كلّمنا ونتفق.</span>
+             <span lang="en">Yes. In Sadat City and Alexandria we come to the factory to see how you work, set the app up and train your staff. Anywhere else, talk to us and we'll work it out.</span></p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="alt" id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2><span lang="ar">جرّب أنفيل ERP ببلاش</span><span lang="en">Try Anvil ERP for free</span></h2>
+        <p style="color:var(--muted)"><span lang="ar">اكتب بياناتك وهتتفتح رسالة واتساب جاهزة. هنرد عليك، ونبعتلك البرنامج، ونساعدك تشغّله.</span>
+          <span lang="en">Fill this in and a ready WhatsApp message opens. We'll reply, send you the app and help you get started.</span></p>
+        <ul class="checks">
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">٣٠ يوم كاملين من غير أي التزام</span><span lang="en">30 full days, no strings attached</span></span></li>
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">نساعدك تنقل بياناتك من Excel</span><span lang="en">We help you move your data in from Excel</span></span></li>
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">زيارة للمصنع في مدينة السادات وإسكندرية</span><span lang="en">Factory visits in Sadat City and Alexandria</span></span></li>
+          <li><svg width="18" height="18"><use href="../assets/icons.svg#i-check"/></svg><span><span lang="ar">رد سريع على واتساب</span><span lang="en">Quick answers on WhatsApp</span></span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="#contact" data-wa data-src="visit" data-wa-ar="السلام عليكم، عايز أحدد زيارة للمصنع عشان أشوف برنامج أنفيل ERP." data-wa-en="Hello, I'd like to book a factory visit to see Anvil ERP.">
+            <svg width="20" height="20"><use href="../assets/icons.svg#i-wa"/></svg><span lang="ar">اطلب زيارة</span><span lang="en">Book a visit</span></a>
+        </div>
+      </div>
+      <form id="lead-form" class="card" autocomplete="on" data-product-ar="برنامج أنفيل ERP للمصانع" data-product-en="Anvil ERP for factories">
+        <div class="fields">
+          <label><span><span lang="ar">اسمك</span><span lang="en">Your name</span></span>
+            <input name="name" required autocomplete="name" data-label-ar="الاسم" data-label-en="Name"></label>
+          <label><span><span lang="ar">اسم المصنع أو الورشة</span><span lang="en">Factory or workshop name</span></span>
+            <input name="company" required autocomplete="organization" data-label-ar="المصنع" data-label-en="Factory"></label>
+          <label><span><span lang="ar">المحافظة أو المدينة</span><span lang="en">City</span></span>
+            <input name="city" autocomplete="address-level2" data-label-ar="المكان" data-label-en="City"></label>
+          <label><span><span lang="ar">كام واحد هيستخدم البرنامج؟</span><span lang="en">How many people will use it?</span></span>
+            <select name="users" data-label-ar="عدد المستخدمين" data-label-en="Users">
+              <option data-ar="١ أو ٢" data-en="1 or 2">١ أو ٢</option>
+              <option data-ar="من ٣ لـ ٥" data-en="3 to 5">من ٣ لـ ٥</option>
+              <option data-ar="من ٦ لـ ١٥" data-en="6 to 15">من ٦ لـ ١٥</option>
+              <option data-ar="أكتر من ١٥" data-en="More than 15">أكتر من ١٥</option>
+            </select></label>
+        </div>
+        <label><span><span lang="ar">أكتر حاجة محتاجها؟</span><span lang="en">What matters most to you?</span></span>
+          <select name="need" data-label-ar="أهم حاجة" data-label-en="Main need">
+            <option data-ar="المخازن بالكيلو والعدد" data-en="Stock by kg and piece">المخازن بالكيلو والعدد</option>
+            <option data-ar="التصنيع وتكلفة كل شغلانة" data-en="Manufacturing and job costs">التصنيع وتكلفة كل شغلانة</option>
+            <option data-ar="المبيعات وحسابات العملاء" data-en="Sales and customer accounts">المبيعات وحسابات العملاء</option>
+            <option data-ar="الحسابات" data-en="Accounting">الحسابات</option>
+            <option data-ar="الموظفين والمرتبات" data-en="Staff and payroll">الموظفين والمرتبات</option>
+            <option data-ar="كل ده" data-en="All of it">كل ده</option>
+          </select></label>
+        <label><span><span lang="ar">بتشتغل بإيه دلوقتي؟</span><span lang="en">What do you use now?</span></span>
+          <input name="current" data-label-ar="بيستخدم دلوقتي" data-label-en="Uses now" data-ph-ar="مثلًا: ورق، Excel، برنامج تاني" data-ph-en="e.g. paper, Excel, another app" placeholder="مثلًا: ورق، Excel، برنامج تاني"></label>
+        <label><span><span lang="ar">عايز تقول حاجة؟</span><span lang="en">Anything else?</span></span>
+          <textarea name="note" data-label-ar="ملاحظات" data-label-en="Notes"></textarea></label>
+        <button class="btn btn-wa" type="submit"><svg width="20" height="20"><use href="../assets/icons.svg#i-wa"/></svg><span lang="ar">ابعت على واتساب</span><span lang="en">Send on WhatsApp</span></button>
+        <p id="form-fallback" class="fine" hidden><span lang="ar">رقم الواتساب لسه ما اتحطش في الصفحة دي.</span><span lang="en">The WhatsApp number isn't on this page yet.</span></p>
+        <p class="fine" style="margin:0"><span lang="ar">الموقع مش بيحفظ أي حاجة. البيانات بتروح في رسالة واتساب أنت اللي بتبعتها.</span><span lang="en">This site saves nothing. Your details go into a WhatsApp message that you send yourself.</span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> ebraheem.dev</span>
+    <a href="../" style="color:inherit"><span lang="ar">كل البرامج</span><span lang="en">All apps</span></a>
+  </div>
+</footer>
+
+<a class="wa-float" href="#contact" data-wa data-src="float" data-wa-ar="السلام عليكم، عايز أعرف أكتر عن برنامج أنفيل ERP للمصانع." data-wa-en="Hello, I'd like to know more about Anvil ERP for factories." aria-label="WhatsApp">
+  <svg width="28" height="28"><use href="../assets/icons.svg#i-wa"/></svg></a>
+
+<script src="../assets/site.js?v=20261219"></script>
+</body>
+</html>

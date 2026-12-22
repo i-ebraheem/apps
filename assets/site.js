@@ -66,6 +66,17 @@ document.querySelectorAll("[data-toggle-theme]").forEach((b) =>
 );
 
 // WhatsApp
+// Lead source: every WhatsApp message ends with a short "Ref:" line, so each chat shows where the lead came from.
+// It joins the page (<body data-page="kp">), the button (data-src="hero") and an optional ?src= in the URL
+// (for example ?src=leaflet-alex on a printed QR code). The URL value is kept for the rest of the visit.
+const urlSrc = (new URLSearchParams(location.search).get("src") || "").replace(/[^\w-]/g, "").slice(0, 32);
+if (urlSrc) { try { sessionStorage.setItem("src", urlSrc); } catch { /* private mode: ignore */ } }
+let visitSrc = urlSrc;
+if (!visitSrc) { try { visitSrc = sessionStorage.getItem("src") || ""; } catch { visitSrc = ""; } }
+function withRef(text, src) {
+  const ref = [document.body?.dataset.page, src, visitSrc].filter(Boolean).join("-");
+  return ref ? `${text}\n\nRef: ${ref}` : text;
+}
 function waLink(text) {
   return `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
 }
@@ -77,7 +88,7 @@ function openWhatsApp(text) {
   window.open(waLink(text), "_blank", "noopener");
 }
 document.querySelectorAll("[data-wa]").forEach((a) => {
-  const msg = () => (document.documentElement.lang === "ar" ? a.dataset.waAr : a.dataset.waEn) || "";
+  const msg = () => withRef((document.documentElement.lang === "ar" ? a.dataset.waAr : a.dataset.waEn) || "", a.dataset.src);
   if (SITE.whatsapp) a.href = waLink(msg());
   a.addEventListener("click", (e) => {
     e.preventDefault();
@@ -98,7 +109,7 @@ form?.addEventListener("submit", (e) => {
     const value = (el.value || "").trim();
     if (value) lines.push(`${ar ? el.dataset.labelAr : el.dataset.labelEn}: ${value}`);
   });
-  const text = lines.join("\n");
+  const text = withRef(lines.join("\n"), "form");
   if (!SITE.whatsapp) {
     const out = document.getElementById("form-fallback");
     if (out) out.hidden = false;

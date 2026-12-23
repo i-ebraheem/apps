@@ -48,7 +48,10 @@ setLang(
 );
 
 document.querySelectorAll("[data-toggle-lang]").forEach((b) =>
-  b.addEventListener("click", () => setLang(document.documentElement.lang === "ar" ? "en" : "ar", true)),
+  b.addEventListener("click", () => {
+    setLang(document.documentElement.lang === "ar" ? "en" : "ar", true);
+    refreshWaLinks();
+  }),
 );
 
 // Theme: follows the system until the visitor picks one.
@@ -87,12 +90,19 @@ function openWhatsApp(text) {
   }
   window.open(waLink(text), "_blank", "noopener");
 }
+function waMessage(a) {
+  return withRef((document.documentElement.lang === "ar" ? a.dataset.waAr : a.dataset.waEn) || "", a.dataset.src);
+}
+// The link address is used when someone copies it or opens it in a new tab, so it follows the page's language too.
+function refreshWaLinks() {
+  if (!SITE.whatsapp) return;
+  document.querySelectorAll("[data-wa]").forEach((a) => { a.href = waLink(waMessage(a)); });
+}
+refreshWaLinks();
 document.querySelectorAll("[data-wa]").forEach((a) => {
-  const msg = () => withRef((document.documentElement.lang === "ar" ? a.dataset.waAr : a.dataset.waEn) || "", a.dataset.src);
-  if (SITE.whatsapp) a.href = waLink(msg());
   a.addEventListener("click", (e) => {
     e.preventDefault();
-    openWhatsApp(msg());
+    openWhatsApp(waMessage(a));
   });
 });
 
